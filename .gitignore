@@ -1,3 +1,10 @@
+# begin santoro
+.idea
+.DS_Store
+report.txt
+
+# end santoro
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
